@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   deploy:
-    uses: movappeu/movapp/.github/workflows/deploy-static.yml@c2b66c59d0eef666ccf959f3061eb99777a32e02
+    uses: movappeu/movapp/.github/workflows/deploy-static.yml@43a330e2062a5e196345c8ead3cb4e9ca507ab30

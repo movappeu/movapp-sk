@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[491],{405:(_,u,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/uk/dictionary",function(){return e(8733)}])},8733:(_,u,e)=>{"use strict";e.r(u),e.d(u,{__N_SSG:()=>s,default:()=>n.default});var n=e(4423),s=!0}},_=>{_.O(0,[9897,9942,6788,836,4423,636,6593,8792],()=>_(_.s=405)),_N_E=_.O()}]);

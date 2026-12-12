@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4239],{8897:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/about",function(){return u(3126)}])}},_=>{_.O(0,[2517,9756,4587,4880,9886,636,6593,8792],()=>_(_.s=8897)),_N_E=_.O()}]);

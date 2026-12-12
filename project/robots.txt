@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://movappeu.github.io/movapp-sk
+
+# Sitemaps
+Sitemap: https://movappeu.github.io/movapp-sk/sitemap.xml
