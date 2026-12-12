@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[6204],{6779:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/dictionary",function(){return u(4423)}])}},_=>{_.O(0,[9897,9942,6788,836,4423,636,6593,8792],()=>_(_.s=6779)),_N_E=_.O()}]);

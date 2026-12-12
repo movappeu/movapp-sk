@@ -1,0 +1,15 @@
+name: Deploy country site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    uses: movappeu/movapp/.github/workflows/deploy-static.yml@c2b66c59d0eef666ccf959f3061eb99777a32e02

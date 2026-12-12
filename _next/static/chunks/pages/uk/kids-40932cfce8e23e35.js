@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4008],{9482:(_,u,e)=>{"use strict";e.r(u),e.d(u,{__N_SSG:()=>n,default:()=>s.default});var s=e(7979),n=!0},9997:(_,u,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/uk/kids",function(){return e(9482)}])}},_=>{_.O(0,[4587,4880,864,3045,7979,636,6593,8792],()=>_(_.s=9997)),_N_E=_.O()}]);

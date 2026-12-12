@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[4294],{6469:(_,s,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/uk/kids/stories",function(){return u(9316)}])},9316:(_,s,u)=>{"use strict";u.r(s),u.d(s,{__N_SSG:()=>n,default:()=>e.default});var e=u(8277),n=!0}},_=>{_.O(0,[4587,8277,636,6593,8792],()=>_(_.s=6469)),_N_E=_.O()}]);
