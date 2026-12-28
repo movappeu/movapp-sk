@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[6731],{2202:(_,e,u)=>{"use strict";u.r(e),u.d(e,{__N_SSG:()=>s,default:()=>n.default});var n=u(8385),s=!0},3326:(_,e,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/uk/kiosk/game/[name]",function(){return u(2202)}])}},_=>{_.O(0,[4587,4880,8407,864,3045,7258,8385,636,6593,8792],()=>_(_.s=3326)),_N_E=_.O()}]);

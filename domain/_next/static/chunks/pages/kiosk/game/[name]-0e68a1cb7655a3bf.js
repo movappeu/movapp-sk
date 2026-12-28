@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1966],{4820:(_,n,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/kiosk/game/[name]",function(){return e(8385)}])}},_=>{_.O(0,[4587,4880,8407,864,3045,7258,8385,636,6593,8792],()=>_(_.s=4820)),_N_E=_.O()}]);
