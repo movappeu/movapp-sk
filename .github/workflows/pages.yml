@@ -13,3 +13,6 @@ permissions:
 jobs:
   deploy:
     uses: movappeu/movapp/.github/workflows/deploy-static.yml@43a330e2062a5e196345c8ead3cb4e9ca507ab30
+    with:
+      # The custom domain serves both languages at the site root and /uk/.
+      directory: domain
